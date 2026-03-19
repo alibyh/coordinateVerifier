@@ -1,0 +1,125 @@
+:root {
+  color-scheme: light dark;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.app {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 16px;
+  display: grid;
+  gap: 12px;
+}
+
+.panel {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 12px 16px;
+}
+
+.panel h1 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.hint {
+  margin: 4px 0 0;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.uploader {
+  display: grid;
+  gap: 8px;
+}
+
+.uploader label {
+  font-weight: 600;
+}
+
+.uploader input[type="file"] {
+  width: 100%;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #0b1220;
+  color: #e2e8f0;
+  padding: 10px;
+}
+
+#map {
+  height: 62vh;
+  min-height: 380px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #1f2937;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: #0b1220;
+  color: #e2e8f0;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.nav-btn:hover {
+  background: #111b2e;
+}
+
+.nav-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.place-info {
+  text-align: center;
+}
+
+#counter {
+  font-weight: 700;
+}
+
+#placeName {
+  margin-top: 2px;
+  font-size: 1rem;
+}
+
+#placeCoords {
+  margin-top: 2px;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.status {
+  margin: 0;
+  color: #fda4af;
+  min-height: 1.2em;
+}
+
+@media (max-width: 600px) {
+  #map {
+    height: 54vh;
+  }
+}

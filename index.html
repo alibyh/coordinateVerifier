@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Places Viewer</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="panel">
+        <h1>Places Map</h1>
+        <p class="hint">Ordered by ID, one place at a time.</p>
+      </header>
+
+      <section class="panel uploader">
+        <label for="jsonFileInput">Upload places JSON file</label>
+        <input id="jsonFileInput" type="file" accept=".json,application/json" />
+      </section>
+
+      <section id="map" aria-label="Map with place location"></section>
+
+      <section class="panel controls">
+        <button id="prevBtn" class="nav-btn" aria-label="Previous place">◀</button>
+        <div class="place-info">
+          <div id="counter">0 / 0</div>
+          <div id="placeName">Loading...</div>
+          <div id="placeCoords"></div>
+        </div>
+        <button id="nextBtn" class="nav-btn" aria-label="Next place">▶</button>
+      </section>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
